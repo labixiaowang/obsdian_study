@@ -1,0 +1,1 @@
+[C语言实现控制算法](【手把手教你用C语言实现各种控制算法(1)——入门】https://www.bilibili.com/video/BV1u1qCBwEei?vd_source=250ee1a41ead67a92fefb1976da7e820)

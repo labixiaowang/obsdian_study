@@ -1,0 +1,10 @@
+{
+  "promptDelete": false,
+  "alwaysUpdateLinks": true,
+  "showLineNumber": true,
+  "readableLineLength": true,
+  "uriCallbacks": true,
+  "showUnsupportedFiles": false,
+  "attachmentFolderPath": "./attachments",
+  "spellcheck": false
+}
